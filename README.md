@@ -1,5 +1,11 @@
 # alfredbez/mago-mockery
 
+> [!WARNING]
+> **This repository is archived and this package is abandoned on Packagist.** Development moved to [`FriendsOfMago/mago-mockery`](https://github.com/FriendsOfMago/mago-mockery) ([documentation](https://friendsofmago.github.io/mago-mockery/)).
+> Migrate with `composer remove --dev alfredbez/mago-mockery && composer require --dev friendsofmago/mago-mockery`.
+> Update `mago.toml` to point your worker command to `vendor/friendsofmago/mago-mockery/resources/worker.php`.
+> Update any `@mago-ignore` or `mago.toml` code prefixes from `alfredbez/mockery/*` to `mockery/*`.
+
 [![ci](https://github.com/alfredbez/mago-mockery/actions/workflows/ci.yml/badge.svg)](https://github.com/alfredbez/mago-mockery/actions/workflows/ci.yml)
 [![Packagist version](https://img.shields.io/packagist/v/alfredbez/mago-mockery.svg)](https://packagist.org/packages/alfredbez/mago-mockery)
 [![Packagist downloads](https://img.shields.io/packagist/dt/alfredbez/mago-mockery.svg)](https://packagist.org/packages/alfredbez/mago-mockery)
